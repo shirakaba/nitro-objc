@@ -1,0 +1,17 @@
+{
+  "cxxNamespace": ["nitroobjc"],
+  "ios": {
+    "iosModuleName": "NitroObjc"
+  },
+  "android": {
+    "androidNamespace": ["nitroobjc"],
+    "androidCxxLibName": "nitroobjc"
+  },
+  "autolinking": {
+    "NitroObjc": {
+      "swift": "NitroObjc",
+      "kotlin": "NitroObjc"
+    }
+  },
+  "ignorePaths": ["node_modules"]
+}
