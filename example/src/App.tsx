@@ -1,12 +1,13 @@
 import { Text, View, StyleSheet } from 'react-native';
 import { multiply } from 'nitro-objc';
-
-const result = multiply(3, 7);
+import { useRef } from 'react';
 
 export default function App() {
+  const result = useRef(multiply(2, 3));
+
   return (
     <View style={styles.container}>
-      <Text>Result: {result}</Text>
+      <Text>Result: {result.current}</Text>
     </View>
   );
 }
